@@ -369,6 +369,29 @@ def build_message(r):
             f"   PUT  {pb} {flow['put_pct']}%\n"
         )
 
+    # الأهداف ووقف الخسارة
+    msg += f"━━━━━━━━━━\n"
+    if final == "CALL":
+        msg += (
+            f"🎯 الأهداف:\n"
+            f"   TP1 · {lvl['R1']:,.2f}\n"
+            f"   TP2 · {lvl['R2']:,.2f}\n"
+            f"   🛑 وقف · {lvl['S1']:,.2f}\n"
+        )
+    elif final == "PUT":
+        msg += (
+            f"🎯 الأهداف:\n"
+            f"   TP1 · {lvl['S1']:,.2f}\n"
+            f"   TP2 · {lvl['S2']:,.2f}\n"
+            f"   🛑 وقف · {lvl['R1']:,.2f}\n"
+        )
+    else:
+        msg += (
+            f"🎯 نطاق السعر:\n"
+            f"   مقاومة · {lvl['R1']:,.2f}\n"
+            f"   دعم    · {lvl['S1']:,.2f}\n"
+        )
+
     # المستويات
     msg += (
         f"━━━━━━━━━━\n"
