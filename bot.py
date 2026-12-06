@@ -5,7 +5,7 @@ Options Flow + Multi-Timeframe + Levels · 24/7
 
 import os, time, datetime, requests, math
 
-TG_TOKEN      = os.getenv("TG_TOKEN",   "9172401655:AAEllXeAdvRqqOahIjKwh2G2KyCMo0r23m8")
+TG_TOKEN      = "9172401655:AAEllXeAdvRqqOahIjKwh2G2KyCMo0r23m8"
 TG_CHAT_ID    = os.getenv("TG_CHAT_ID", "7401900254")
 INTERVAL_MINS = int(os.getenv("INTERVAL_MINS", "5"))
 
